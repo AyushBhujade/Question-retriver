@@ -1,0 +1,9 @@
+openai
+python-dotenv
+asyncio
+pandas
+qdrant-client
+sentence-transformers
+scikit-learn
+rank-bm25
+numpy
